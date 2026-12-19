@@ -45,7 +45,3 @@
 ### Open To
 
 Remote part-time, project-based (contract), or junior engineering roles: **PCB Layout / Junior Hardware**, **Component Engineering (BOM & analogs)**, **RF/Analog Support**, **Hardware Technical Writing (GOST/ESKD)**, and **MATLAB/Comms Simulation**.
-
-<p align="center">
-  <img src="assets/footer.svg" alt="RF Oscilloscope Footer" width="100%" />
-</p>
