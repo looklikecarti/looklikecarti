@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="looklikecarti — Radio Engineering, Analog/RF, PCB &amp; SPICE" width="100%" />
+  <img src="assets/banner-winter.svg" alt="tikhondengi — Radio Engineering, Analog/RF, PCB &amp; SPICE" width="100%" />
 </p>
 
 **Radio Engineering & Electronics Student (4th Year, SPb) · Analog / RF Design · PCB & Hardware Assembly**
